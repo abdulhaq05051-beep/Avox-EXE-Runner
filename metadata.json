@@ -1,0 +1,6 @@
+{
+  "name": "Avox EXE Runner",
+  "description": "Manajer kontainer Windows C:\\, penginstal paket .exe lokal tanpa ROM, jembatan internet, mouse/keyboard virtual, inspektor PE/COFF, dan konsol perintah interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

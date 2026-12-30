@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">Avox EXE Runner</string>
+    <string name="nav_library">Beranda</string>
+    <string name="nav_containers">Drive C:</string>
+    <string name="nav_inspector">Inspektor</string>
+    <string name="nav_terminal">Terminal</string>
+
+    <string name="hero_subtitle">Tanpa ROM / ISO Windows · Drive C:\\</string>
+    <string name="hero_title">Instal &amp; Analisis .exe</string>
+    <string name="action_import_exe">Instal .exe</string>
+    <string name="action_create_sample">Buat Contoh PE</string>
+    <string name="action_run">Jalankan</string>
+    <string name="action_inspect">Inspeksi</string>
+    <string name="action_open_external">Buka di Wine/Eksternal</string>
+    <string name="action_uninstall">Hapus Instalasi</string>
+    <string name="action_create_container">Kontainer Baru</string>
+    <string name="action_browse_drive">Jelajahi C:\\</string>
+    <string name="action_settings">Konfigurasi</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_save">Simpan</string>
+    <string name="action_close">Tutup</string>
+    <string name="action_copy_hash">Salin SHA-256</string>
+    <string name="action_clear_logs">Bersihkan</string>
+
+    <string name="runtime_notice_title">Tanpa ROM / ISO Windows</string>
+    <string name="runtime_notice_body">Avox EXE Runner TIDAK memerlukan instalasi file ROM atau ISO Windows bergiga-giga. Struktur direktori virtual Drive C:\\ dibuat ringan langsung di memori Android untuk menginstal, mengekstrak arsip ZIP, menganalisis header PE/COFF, dan mengoperasikan konsol perintah. Untuk menjalankan biner x86/x64 Windows secara grafis penuh di Android ARM64, Avox EXE Runner meneruskan file ke lapisan translasi eksternal (Wine/Winlator) jika terpasang.</string>
+
+    <string name="empty_library_title">Belum ada program .exe terinstal</string>
+    <string name="empty_library_desc">Ketuk Instal .exe untuk memilih file dari perangkat via Storage Access Framework, atau buat file biner PE contoh untuk langsung mencoba.</string>
+
+    <string name="inspector_empty_title">Pilih file .exe untuk diinspeksi</string>
+    <string name="inspector_empty_desc">Pilih program dari kontainer atau muat file .exe baru untuk melihat header PE, arsitektur, entropi seksi, DLL, string, dan hex dump.</string>
+
+    <string name="cd_app_icon">Ikon program</string>
+    <string name="cd_hero_banner">Latar belakang ruang kerja Avox EXE Runner</string>
+    <string name="cd_back">Kembali</string>
+    <string name="cd_import_exe">Pilih dan instal file .exe</string>
+    <string name="cd_container_icon">Ikon kontainer Windows</string>
+    <string name="cd_folder_icon">Ikon folder</string>
+    <string name="cd_file_icon">Ikon file</string>
+    <string name="cd_send_command">Kirim perintah ke konsol</string>
+    <string name="cd_search">Cari</string>
+    <string name="cd_copy">Salin</string>
+    <string name="cd_info">Informasi runtime</string>
+    <string name="cd_delete">Hapus</string>
+    <string name="cd_edit">Ubah konfigurasi</string>
+    <string name="cd_share">Buka dengan aplikasi lain</string>
+    <string name="cd_create_folder">Buat folder baru</string>
+    <string name="cd_refresh">Muat ulang</string>
+</resources>
